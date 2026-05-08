@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <parent>
+        <groupId>com.MilanKing.mlk12306</groupId>
+        <artifactId>index12306-all</artifactId>
+        <version>0.0.1-SNAPSHOT</version>
+        <relativePath>../pom.xml</relativePath>
+    </parent>
+    <groupId>com.MilanKing.mlk12306</groupId>
+    <artifactId>index12306-frameworks</artifactId>
+    <version>0.0.1-SNAPSHOT</version>
+    <name>frameworks</name>
+    <packaging>pom</packaging>
+    <description>frameworks</description>
+    <url/>
+    <licenses>
+        <license/>
+    </licenses>
+    <developers>
+        <developer/>
+    </developers>
+    <scm>
+        <connection/>
+        <developerConnection/>
+        <tag/>
+        <url/>
+    </scm>
+    <modules>
+        <module>base</module>
+        <module>convention</module>
+        <module>bizs</module>
+        <module>designpattern</module>
+        <module>common</module>
+        <module>database</module>
+        <module>distributedid</module>
+        <module>log</module>
+        <module>cache</module>
+        <module>web</module>
+        <module>idempotent</module>
+    </modules>
+    <properties>
+        <java.version>17</java.version>
+    </properties>
+
+</project>
